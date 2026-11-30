@@ -1,0 +1,20 @@
+{
+  "projectName": "متجر ريست VIP",
+  "version": "v3.0",
+  "currency": "SDG",
+  "depositGateway": {
+    "provider": "ماي كاشي",
+    "accountNumber": "401229900",
+    "beneficiaryName": "فضل الله",
+    "minDeposit": 2500
+  },
+  "referralProgram": {
+    "minDepositThreshold": 15000,
+    "rewardAmount": 7000
+  },
+  "purchaseFlow": {
+    "countdownSeconds": 5,
+    "telegramAgent": "webroky"
+  },
+  "entryPoint": "index.html"
+}
